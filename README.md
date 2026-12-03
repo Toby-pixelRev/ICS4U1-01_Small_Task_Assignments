@@ -22,7 +22,7 @@ This repository contains a detailed collection of every project I created using 
 ### **Project Collection**
 | ***Project Title*** | ***Project Description*** |
 |-------|-------|
-| ***ICS4U1-01: Little Luna's Secret Treasure*** | ***This project was developed as an assigned topical project in the ICS4U1: Computer Science course with a original theme featuring original character I drew and created called Little Luna as the player helps find the missing treasures in a tresure hunt-like game.*** |
+| ***ICS4U1-01: Little Luna's Secret Treasure*** | ***This project was developed as an assigned topical project in the ICS4U1: Computer Science course with a original theme featuring original character I drew and created called Little Luna as the player helps her find the missing treasures in a tresure hunt-like game.*** |
 | ***ICS4U1-01: Anime Jumble Game*** | ***This project was developed as an assigned topical project in the ICS4U1: Computer Science course. It is designed to be an anime-themed jumble game where the player needs to guess the name of an anime character.*** |
 | ***ICS4U1-01: Randomizing Cards Game*** | ***This project was developed as an assigned topical project in the ICS4U1: Computer Science course. It is designed as a simple program that reads from a text file of all possible cards from all four suites and gives the users a randomized set of cards.*** |
 
