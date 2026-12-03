@@ -16,7 +16,8 @@ This repository contains a detailed collection of every project I created using 
 ## **Getting Started**
 ### **Requirements**
 - Any version of **Visual Studio 2022** or Higher.
-- **Visual Studio C# Development Package** Installed
+- **Visual Studio C# Development Package** Installed.
+- Any Current Version or **.NET Framework** or **.NET** Installed.
 
 ### **Project Collection**
 | ***Project Title*** | ***Project Description*** |
